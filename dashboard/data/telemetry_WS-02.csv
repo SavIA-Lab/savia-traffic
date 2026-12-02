@@ -20745,3 +20745,4 @@ timestamp,device_id,hostname,cpu_usage_percent,ram_usage_percent,ram_used_gb,sto
 2026-12-02T14:03:40Z,administrador,workstation2,10.0,9.5,5.84,85,11,1.48,7126,10469,45,45,0,0,online,508,0.2.0
 2026-12-02T14:04:42Z,administrador,workstation2,1.1,9.7,5.97,85,0,1.75,7126,10556,45,46,0,0,online,569,0.2.0
 2026-12-02T14:05:43Z,administrador,workstation2,11.7,9.8,5.99,85,18,1.70,7446,10556,47,46,0,0,online,630,0.2.0
+2026-12-02T14:06:50Z,administrador,workstation2,6.0,9.9,6.08,85,0,0.71,7446,10716,47,47,0,0,online,697,0.2.0
