@@ -22021,3 +22021,13 @@ timestamp,device_id,hostname,cpu_usage_percent,ram_usage_percent,ram_used_gb,sto
 2026-12-03T11:57:14Z,administrador,workstation2,0.3,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79321,0.2.0
 2026-12-03T11:58:15Z,administrador,workstation2,0.1,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79382,0.2.0
 2026-12-03T11:59:16Z,administrador,workstation2,0.1,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79444,0.2.0
+2026-12-03T12:00:22Z,administrador,workstation2,0.2,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79510,0.2.0
+2026-12-03T12:01:24Z,administrador,workstation2,0.1,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79571,0.2.0
+2026-12-03T12:02:25Z,administrador,workstation2,0.2,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79632,0.2.0
+2026-12-03T12:03:26Z,administrador,workstation2,0.2,9.1,5.57,85,0,0.32,34985,40029,154,121,0,0,online,79693,0.2.0
+2026-12-03T12:04:27Z,administrador,workstation2,0.1,9.1,5.58,85,0,0.32,34985,40116,154,122,0,0,online,79755,0.2.0
+2026-12-03T12:05:29Z,administrador,workstation2,0.2,9.1,5.58,85,0,0.32,35145,40116,155,122,0,0,online,79816,0.2.0
+2026-12-03T12:06:30Z,administrador,workstation2,0.1,9.1,5.58,85,0,0.32,35145,40276,155,123,0,0,online,79877,0.2.0
+2026-12-03T12:07:31Z,administrador,workstation2,0.1,9.1,5.58,85,0,0.32,35145,40276,155,123,0,0,online,79938,0.2.0
+2026-12-03T12:08:32Z,administrador,workstation2,0.1,9.1,5.59,85,0,0.32,35145,40276,155,123,0,0,online,80000,0.2.0
+2026-12-03T12:09:34Z,administrador,workstation2,0.1,9.1,5.58,85,0,0.32,35145,40276,155,123,0,0,online,80061,0.2.0
