@@ -21460,3 +21460,4 @@ timestamp,device_id,hostname,cpu_usage_percent,ram_usage_percent,ram_used_gb,sto
 2026-12-03T02:20:06Z,administrador,workstation2,1.1,9.0,5.52,85,0,0.31,31715,31054,135,95,0,0,online,44694,0.2.0
 2026-12-03T02:21:08Z,administrador,workstation2,0.5,9.0,5.51,85,0,0.31,31715,31054,135,95,0,0,online,44755,0.2.0
 2026-12-03T02:22:10Z,administrador,workstation2,0.2,9.0,5.51,85,0,0.31,31715,34430,135,99,0,0,online,44817,0.2.0
+2026-12-03T02:23:11Z,administrador,workstation2,0.2,9.0,5.52,85,0,0.32,31715,37806,135,103,0,0,online,44878,0.2.0
