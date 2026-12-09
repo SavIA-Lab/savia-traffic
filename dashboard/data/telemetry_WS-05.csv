@@ -33286,3 +33286,13 @@ timestamp,station_user,hostname,cpu_usage_percent,ram_usage_percent,ram_used_gb,
 2026-12-09T06:52:58Z,amin1,amin1-System-Product-Name,0.7,14.0,8.59,10,Failed to initialize NVML: Driver/library version mismatch,,52439687311,39794841747,39200189,46424352,16,0,online,1348082,0.2.0
 2026-12-09T06:53:59Z,amin1,amin1-System-Product-Name,0.7,14.0,8.59,10,Failed to initialize NVML: Driver/library version mismatch,,52439695002,39794852230,39200228,46424398,16,0,online,1348143,0.2.0
 2026-12-09T06:55:00Z,amin1,amin1-System-Product-Name,1.0,14.0,8.60,10,Failed to initialize NVML: Driver/library version mismatch,,52439697258,39794855115,39200252,46424425,16,0,online,1348205,0.2.0
+2026-12-09T06:56:05Z,amin1,amin1-System-Product-Name,0.7,14.0,8.58,10,Failed to initialize NVML: Driver/library version mismatch,,52439713447,39794871990,39200333,46424519,16,0,online,1348270,0.2.0
+2026-12-09T06:57:07Z,amin1,amin1-System-Product-Name,0.9,14.0,8.59,10,Failed to initialize NVML: Driver/library version mismatch,,52439715248,39794873893,39200352,46424541,16,0,online,1348331,0.2.0
+2026-12-09T06:58:08Z,amin1,amin1-System-Product-Name,1.0,13.9,8.54,10,Failed to initialize NVML: Driver/library version mismatch,,52439716043,39794874846,39200363,46424553,16,0,online,1348392,0.2.0
+2026-12-09T06:59:09Z,amin1,amin1-System-Product-Name,1.0,14.0,8.56,10,Failed to initialize NVML: Driver/library version mismatch,,52439747598,39794899126,39200447,46424641,16,0,online,1348453,0.2.0
+2026-12-09T07:00:10Z,amin1,amin1-System-Product-Name,0.7,14.0,8.59,10,Failed to initialize NVML: Driver/library version mismatch,,52439777948,39794912066,39200523,46424717,16,0,online,1348514,0.2.0
+2026-12-09T07:01:11Z,amin1,amin1-System-Product-Name,0.6,14.0,8.56,10,Failed to initialize NVML: Driver/library version mismatch,,52439804211,39794921566,39200579,46424775,16,0,online,1348576,0.2.0
+2026-12-09T07:02:13Z,amin1,amin1-System-Product-Name,0.7,14.0,8.56,10,Failed to initialize NVML: Driver/library version mismatch,,52439809731,39794924341,39200606,46424806,16,0,online,1348637,0.2.0
+2026-12-09T07:03:14Z,amin1,amin1-System-Product-Name,0.7,14.0,8.57,10,Failed to initialize NVML: Driver/library version mismatch,,52439820385,39794928545,39200647,46424849,16,0,online,1348698,0.2.0
+2026-12-09T07:04:15Z,amin1,amin1-System-Product-Name,0.6,14.0,8.58,10,Failed to initialize NVML: Driver/library version mismatch,,52439864098,39794953945,39200752,46424970,16,0,online,1348759,0.2.0
+2026-12-09T07:05:16Z,amin1,amin1-System-Product-Name,0.7,14.0,8.57,10,Failed to initialize NVML: Driver/library version mismatch,,52439865885,39794955788,39200771,46424990,16,0,online,1348820,0.2.0
