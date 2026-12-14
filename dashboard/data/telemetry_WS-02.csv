@@ -37396,3 +37396,13 @@ timestamp,device_id,hostname,cpu_usage_percent,ram_usage_percent,ram_used_gb,sto
 2026-12-14T11:42:14Z,administrador,workstation2,0.3,24.2,14.85,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1028821,0.2.0
 2026-12-14T11:43:15Z,administrador,workstation2,0.5,24.2,14.85,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1028882,0.2.0
 2026-12-14T11:44:16Z,administrador,workstation2,0.4,24.2,14.85,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1028943,0.2.0
+2026-12-14T11:45:22Z,administrador,workstation2,0.3,24.2,14.83,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029009,0.2.0
+2026-12-14T11:46:23Z,administrador,workstation2,0.5,24.2,14.84,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029070,0.2.0
+2026-12-14T11:47:24Z,administrador,workstation2,0.4,24.2,14.83,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029132,0.2.0
+2026-12-14T11:48:26Z,administrador,workstation2,0.4,24.2,14.84,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029193,0.2.0
+2026-12-14T11:49:27Z,administrador,workstation2,0.3,24.2,14.84,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029254,0.2.0
+2026-12-14T11:50:28Z,administrador,workstation2,0.4,24.3,14.88,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029315,0.2.0
+2026-12-14T11:51:29Z,administrador,workstation2,4.6,24.3,14.89,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029377,0.2.0
+2026-12-14T11:52:31Z,administrador,workstation2,0.5,24.2,14.84,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029438,0.2.0
+2026-12-14T11:53:32Z,administrador,workstation2,0.4,24.2,14.83,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029499,0.2.0
+2026-12-14T11:54:33Z,administrador,workstation2,0.5,24.2,14.85,87,Failed to initialize NVML: Driver/library version mismatch,,1185769846,2562099579,1058166,1872101,3,0,online,1029560,0.2.0
